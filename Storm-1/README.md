@@ -49,7 +49,7 @@ The Security Operations team flagged the suspicious attachment execution and rec
 | **Thunderbird** | Free and open-source email client used to open and visually inspect `dump.eml`              |
 | **cat**         | Built-in CLI tool used to display the raw content of `dump.eml` for header analysis         |
 | **CyberChef**   | Decoding Base64-encoded ZIP attachment to preview archive contents                          |
-| **lnkparse**    | Python-based forensic tool for parsing LNK (Windows Shortcut) files and extracting metadata |
+| **lnkparse3**    | Python-based forensic tool for parsing LNK (Windows Shortcut) files and extracting metadata |
 
 ### Endpoint Log Analysis
 
