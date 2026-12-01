@@ -78,7 +78,7 @@ Prior to exfiltrating the KeePass database, the attacker accessed the victim's *
 | **Thunderbird** | Email client used to visually open and inspect `dump.eml` and its attachment             |
 | **cat**        | Displays the raw MIME source of `dump.eml` for header and body inspection                 |
 | **CyberChef**  | Decodes Base64-encoded MIME attachment data to preview the ZIP archive contents           |
-| **lnkparse**  | Python-based forensic tool for parsing `.lnk` (Windows Shortcut) binary files and extracting embedded metadata and Command Line Arguments |
+| **lnkparse3**  | Python-based forensic tool for parsing `.lnk` (Windows Shortcut) binary files and extracting embedded metadata and Command Line Arguments |
 
 #### Endpoint Security
 
