@@ -71,12 +71,12 @@ Microsoft Word (`WINWORD.EXE`, PID `1124`) spawned `wscript.exe` (PID `4260`) to
 
 ### 2.3 Tools Used
 
-| Tool             | Purpose                                                                                  |
-|------------------|------------------------------------------------------------------------------------------|
-| **grep**         | Case-insensitive text search used to extract email headers and filter command outputs    |
-| **md5sum**       | Computes MD5 hashes of extracted attachments for threat intelligence correlation         |
-| **Olevba**       | Extracts and analyses VBA (Visual Basic for Applications) macros from Microsoft Office documents |
-| **Volatility 3** | Python-based memory forensics framework used to inspect processes, network sockets, DLLs, and cached files in RAM |
+| Tool               | Purpose                                                                                  |
+|--------------------|------------------------------------------------------------------------------------------|
+| **grep**           | Case-insensitive text search used to extract email headers and filter command outputs    |
+| **md5sum**         | Computes MD5 hashes of extracted attachments for threat intelligence correlation         |
+| **Olevba**         | Extracts and analyses VBA (Visual Basic for Applications) macros from Microsoft Office documents |
+| **Volatility 3**   | Python-based memory forensics framework used to inspect processes, network sockets, DLLs, and cached files in RAM |
 | **strings**      | Extracts printable character sequences from the raw memory image to recover URLs and commands |
 
 ---
