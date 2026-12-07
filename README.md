@@ -8,7 +8,7 @@
 
 ## 📌 Portfolio Overview
 
-This repository documents **four end-to-end Blue Team / SOC Level 1 incident investigations** conducted across realistic enterprise compromise scenarios. Acting in the role of **Incident Responder / Security Analyst / Threat Intelligence**, each investigation reconstructs the full adversary kill chain—from initial access through persistence, credential harvesting, lateral movement, and final impact—using industry-standard forensic, network, memory, and SIEM tooling.
+This repository documents **four end-to-end Blue Team / SOC Level 1 incident investigations** conducted across realistic enterprise compromise scenarios. Acting in the role of **Incident Responder / Security Analyst / Threat Intelligence Analyst**, each investigation reconstructs the full adversary kill chain—from initial access through persistence, credential harvesting, lateral movement, and final impact—using industry-standard forensic, network, memory, and SIEM tooling.
 
 Each project includes:
 - A structured technical **`README.md`** summarising scope, artefacts, tooling, IOCs, and MITRE ATT&CK coverage.
